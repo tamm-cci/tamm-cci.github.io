@@ -95,12 +95,12 @@ The use of OneDrive is strongly recommended for all long-term data storage. If y
 
   * For Isambard3, access is via invitation, rather than registration. Please speak with Andy if you'd like an account. Software and example job scripts are available at `/projects/c5b` (which is defined as the environment variable `$PROJECTDIR`). Benchmarking data is available `here <https://cf-my.sharepoint.com/:p:/g/personal/logsdaila_cardiff_ac_uk/IQD6JpYEnyEBSL5O0I9fXsJDAdUZcqrq_VrDn3BHmIVKDO8?e=QLzctY>`_. Advanced instructions for configuring job scripts are available on the `official documentation pages <https://docs.isambard.ac.uk/user-documentation/guides/slurm-advanced/#multi-node-jobs-isambard-3>`_.
 
-* `Young <https://www.rc.ucl.ac.uk/docs/Clusters/Young/>`_ and `ARCHER2 <https://www.archer2.ac.uk/>`_ : Our access is managed through the `Materials Chemistry Consortium <https://mcc.chem.ucl.ac.uk/>`_, with proposal deadlines every 6 months. If you are applying for compute time, please review the group's `best practice guide and example applications <#best-practice-proposals>`_. All previously submitted applications are also listed on the MCC webpages.
+* `Young <https://www.rc.ucl.ac.uk/docs/Clusters/Young/>`_ and `Cirrus <https://www.cirrus.ac.uk/>`_ : Our access is managed through the `Materials Chemistry Consortium <https://mcc.chem.ucl.ac.uk/>`_, with proposal deadlines every 6 months. If you are applying for compute time, please review the group's `best practice guide and example applications <#best-practice-proposals>`_. All previously submitted applications are also listed on the MCC webpages.
 
 .. note::
   * On Young, software and example job scripts are available at `/home/mmm0170`
 
-  * On ARCHER2, software and example job scripts are available at `/work/e05/e05-files-log/shared`
+  * On Cirrus, software and example job scripts are available at `/epccfs/e05/e05-files-log/shared/`
 
 .. warning::
    On all HPC systems, the Python software you need is loaded in a "virtual environment" using our submission scripts. If you want to have your own versions of software, you can setup a personal `virtual environment <https://opensource.com/article/19/4/managing-python-packages>`_ or using `pip3 install --user <modulename>` (or, if `pip3` fails, use `python3 -m pip`). Make sure you have loaded the Python module beforehand!
